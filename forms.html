@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms in HTML</title>
+</head>
+<body>
+    <nav>
+        <h1><i>Notes</i>Zilla - HTML Learning Hub</h1>
+        <hr>
+        <p>
+            <a href="home.html" target="_blank">Home</a> | 
+            <a href="basics.html" target="_blank">HTML Basics</a> | 
+            <a href="tags.html" target="_blank">HTML Tags</a> | 
+            <a href="forms.html" target="_blank">Forms</a> | 
+            <a href="tables.html" target="_blank">Tables</a> | 
+            <a href="multimedia.html" target="_blank">Multimedia</a> | 
+            <a href="semantic.html" target="_blank">Semantic HTML</a> | 
+            <a href="projects.html" target="_blank">Projects</a>
+        </p>
+        <hr>
+    </nav>
+    
+    <!-- FORMS SECTION -->
+    <section id="forms">
+        <h1>📝 HTML Forms</h1>
+
+        <h2>Basic Form Structure</h2>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <p>
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name" required placeholder="Full Name">
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required placeholder="Email">
+                </p>
+
+                <p>
+                    <label for="age">Age:</label><br>
+                    <input type="number" id="age" name="age" min="1" max="120" placeholder="Age">
+                </p>
+
+                <p>
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password" placeholder="Password">
+                </p>
+
+                <p>
+                    <label for="gender">Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label><br>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </p>
+
+                <p>
+                    <label for="skills">Skills (select multiple):</label><br>
+                    <input type="checkbox" id="html" name="skills" value="html">
+                    <label for="html">HTML</label><br>
+                    <input type="checkbox" id="css" name="skills" value="css">
+                    <label for="css">CSS</label><br>
+                    <input type="checkbox" id="js" name="skills" value="js">
+                    <label for="js">JavaScript</label>
+                </p>
+
+                <p>
+                    <label for="country">Country:</label><br>
+                    <select id="country" name="country">
+                        <option value="">Select a country</option>
+                        <option value="india">India</option>
+                        <option value="usa">USA</option>
+                        <option value="uk">UK</option>
+                        <option value="canada">Canada</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your message here..."></textarea>
+                </p>
+
+                <p>
+                    <label for="birthday">Birthday:</label><br>
+                    <input type="date" id="birthday" name="birthday">
+                </p>
+
+                <p>
+                    <label for="resume">Upload Resume:</label><br>
+                    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+                </p>
+
+                <p>
+                    <input type="submit" value="Submit Form">
+                    <input type="reset" value="Reset Form">
+                </p>
+            </fieldset>
+        </form>
+
+        <h2>Form Input Types Reference</h2>
+        <table border="1" cellpadding="5" cellspacing="0" width="100%">
+            <tr bgcolor="lightgray">
+                <th>Input Type</th>
+                <th>Description</th>
+                <th>Example</th>
+            </tr>
+            <tr>
+                <td>text</td>
+                <td>Single-line text input</td>
+                <td>&lt;input type="text"&gt;</td>
+            </tr>
+            <tr>
+                <td>email</td>
+                <td>Email address input</td>
+                <td>&lt;input type="email"&gt;</td>
+            </tr>
+            <tr>
+                <td>password</td>
+                <td>Password input (hidden)</td>
+                <td>&lt;input type="password"&gt;</td>
+            </tr>
+            <tr>
+                <td>number</td>
+                <td>Numeric input</td>
+                <td>&lt;input type="number"&gt;</td>
+            </tr>
+            <tr>
+                <td>radio</td>
+                <td>Radio button (single choice)</td>
+                <td>&lt;input type="radio"&gt;</td>
+            </tr>
+            <tr>
+                <td>checkbox</td>
+                <td>Checkbox (multiple choices)</td>
+                <td>&lt;input type="checkbox"&gt;</td>
+            </tr>
+            <tr>
+                <td>file</td>
+                <td>File upload</td>
+                <td>&lt;input type="file"&gt;</td>
+            </tr>
+            <tr>
+                <td>date</td>
+                <td>Date picker</td>
+                <td>&lt;input type="date"&gt;</td>
+            </tr>
+        </table>
+
+        <p><a href="index.html">🏠 Back to Home</a></p>
+        <hr>
+    </section>
+  
+   <!-- FOOTER -->
+    <footer>
+        <center>
+            <h3>About NotesZilla</h3>
+            <p>NotesZilla is your comprehensive HTML learning platform created for students by students.</p>
+            <p>All content is carefully curated and explained in simple terms.</p>
+            <br>
+            <p><b>Contact Information:</b></p>
+            <p>Email: <a href="mailto:yguptangl@gmail.com">yguptangl@gmail.com</a></p>
+            <br>
+            <p><small>&copy; 2025 NotesZilla - Coder Army | All Rights Reserved</small></p>
+            <p><small>Created with ❤️ for HTML learners everywhere</small></p>
+        </center>
+    </footer>
+</body>
+</html>

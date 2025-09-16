@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables in HTML</title>
+</head>
+<body>
+    <nav>
+        <h1><i>Notes</i>Zilla - HTML Learning Hub</h1>
+        <hr>
+        <p>
+            <a href="home.html" target="_blank">Home</a> | 
+            <a href="basics.html" target="_blank">HTML Basics</a> | 
+            <a href="tags.html" target="_blank">HTML Tags</a> | 
+            <a href="forms.html" target="_blank">Forms</a> | 
+            <a href="tables.html" target="_blank">Tables</a> | 
+            <a href="multimedia.html" target="_blank">Multimedia</a> | 
+            <a href="semantic.html" target="_blank">Semantic HTML</a> | 
+            <a href="projects.html" target="_blank">Projects</a>
+        </p>
+        <hr>
+    </nav>
+    <!-- TABLES SECTION -->
+    <section id="tables">
+        <h1>📊 HTML Tables</h1>
+
+        <h2>Basic Table Structure</h2>
+        <table border="1" cellpadding="10" cellspacing="0" width="80%">
+            <caption><b>Student Marks Sheet</b></caption>
+            <thead>
+                <tr bgcolor="lightblue">
+                    <th>Roll No</th>
+                    <th>Student Name</th>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="3">101</td>
+                    <td rowspan="3">YASH GUPTA</td>
+                    <td>HTML</td>
+                    <td align="center">95</td>
+                    <td align="center"><font color="green">A+</font></td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td align="center">88</td>
+                    <td align="center"><font color="green">A</font></td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td align="center">92</td>
+                    <td align="center"><font color="green">A+</font></td>
+                </tr>
+                <tr>
+                    <td rowspan="3">102</td>
+                    <td rowspan="3">ROHIT NEGI</td>
+                    <td>HTML</td>
+                    <td align="center">87</td>
+                    <td align="center"><font color="green">A</font></td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td align="center">91</td>
+                    <td align="center"><font color="green">A+</font></td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td align="center">85</td>
+                    <td align="center"><font color="green">A</font></td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr bgcolor="lightgray">
+                    <td colspan="3" align="center"><b>Total Students</b></td>
+                    <td align="center"><b>2</b></td>
+                    <td align="center"><b>-</b></td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <h2>Table Tags Reference</h2>
+        <ul>
+            <li><b>&lt;table&gt;</b> - Defines the table</li>
+            <li><b>&lt;caption&gt;</b> - Table title/caption</li>
+            <li><b>&lt;thead&gt;</b> - Table header section</li>
+            <li><b>&lt;tbody&gt;</b> - Table body section</li>
+            <li><b>&lt;tfoot&gt;</b> - Table footer section</li>
+            <li><b>&lt;tr&gt;</b> - Table row</li>
+            <li><b>&lt;th&gt;</b> - Table header cell</li>
+            <li><b>&lt;td&gt;</b> - Table data cell</li>
+        </ul>
+
+        <h2>Table Attributes</h2>
+        <ul>
+            <li><b>border</b> - Adds border to table</li>
+            <li><b>cellpadding</b> - Space inside cells</li>
+            <li><b>cellspacing</b> - Space between cells</li>
+            <li><b>width/height</b> - Table dimensions</li>
+            <li><b>colspan</b> - Spans multiple columns</li>
+            <li><b>rowspan</b> - Spans multiple rows</li>
+            <li><b>bgcolor</b> - Background color</li>
+            <li><b>align</b> - Text alignment</li>
+        </ul>
+
+        <p><a href="index.html">🏠 Back to Home</a></p>
+        <hr>
+    </section>
+  
+    <!-- FOOTER -->
+    <footer>
+        <center>
+            <h3>About NotesZilla</h3>
+            <p>NotesZilla is your comprehensive HTML learning platform created for students by students.</p>
+            <p>All content is carefully curated and explained in simple terms.</p>
+            <br>
+            <p><b>Contact Information:</b></p>
+            <p>Email: <a href="mailto:yguptangl@gmail.com">yguptangl@gmail.com</a></p>
+            <br>
+            <p><small>&copy; 2025 NotesZilla - Coder Army | All Rights Reserved</small></p>
+            <p><small>Created with ❤️ for HTML learners everywhere</small></p>
+        </center>
+    </footer>
+</body>
+</html>
